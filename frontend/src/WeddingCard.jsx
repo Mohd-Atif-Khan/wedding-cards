@@ -106,8 +106,8 @@ export default function WeddingCard() {
       {/* Main Card */}
       <div className="max-w-2xl w-full mt-12 bg-white/5 backdrop-blur-xl border border-emerald-700 rounded-3xl shadow-2xl p-8 md:p-12 text-center relative overflow-hidden">
 
-        <div className="absolute -top-20 -left-20 w-72 h-72 bg-emerald-600 opacity-20 blur-3xl"></div>
-        <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-emerald-500 opacity-20 blur-3xl"></div>
+        <div className="absolute -top-20 -left-20 w-72 h-72 bg-emerald-600 opacity-20 blur-3xl pointer-events-none"></div>
+        <div className="absolute -bottom-20 -right-20 w-72 h-72 bg-emerald-500 opacity-20 blur-3xl pointer-events-none"></div>
 
         <p className="uppercase tracking-[6px] text-emerald-300 text-xs md:text-sm">
           Wedding Invitation
